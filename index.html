@@ -87,7 +87,7 @@ GDPR, California law (CCPA as amended by the CPRA) and other US state privacy la
   (45 days for California requests).</p>
 
 <h2 id="ads">Ads and tracking</h2>
-<p>File Zone is paid for by a small banner ad from Google AdMob. This is the only tracking in the app.</p>
+<p>File Zone is paid for by a small banner ad from Google AdMob. This is the only tracking done for advertising. Two Google libraries also send usage data, described below.</p>
 <h3>When it runs</h3>
 <ul>
   <li>The first time in a session that you open a screen that shows a banner, File Zone asks Google
@@ -193,7 +193,7 @@ shown and earnings by country. Nothing that identifies you.</p>
   <li><strong>Code Zone:</strong> the list of language packs comes from GitHub, and building an app
     downloads the libraries and tools it needs from Maven Central, Google’s Android repository and
     GitHub.</li>
-  <li><strong>One-time model downloads:</strong> the body-tracking model (Google), and speech-to-text for
+  <li><strong>One-time model downloads:</strong> the body-tracking model (Google MediaPipe), and speech-to-text for
     movie captions (Hugging Face and jsDelivr), downloaded the first time you use that feature. After
     that it runs on the phone.</li>
   <li><strong>The AI assistant:</strong> see the next section.</li>
@@ -252,7 +252,7 @@ until you turn it on.</p>
 </ul>
 
 <h2 id="phone">What File Zone keeps on your phone</h2>
-<p>These are stored only on your phone, and uninstalling File Zone deletes them:</p>
+<p>These are stored only on your phone. Which ones an uninstall removes is explained under “How long information is kept”:</p>
 <ul>
   <li>Your files, notes, recordings, edited pictures and documents, where you save them.</li>
   <li><strong>Notification history</strong>, if you turn it on: every notification as it arrives, for 7,
@@ -371,9 +371,9 @@ database addresses you enter yourself, and File Zone’s own FTP server on your 
 are encrypted on the phone.</p>
 
 <h2 id="open">Open source</h2>
-<p>File Zone’s code is public so you can check what it does:
-  <a href="https://github.com/buggypather/fm">github.com/buggypather/fm</a>. Questions and bug reports
-  are welcome there as issues.</p>
+<p>File Zone’s own code isn’t public. Some of the small libraries made for it are published as open
+source at <a href="https://github.com/buggypather">github.com/buggypather</a>. To ask what File Zone does
+with information, email <a href="mailto:buggedapps@pm.me">buggedapps@pm.me</a>.</p>
 
 <h2>Changes</h2>
 <p>If this policy changes, the new version will be published here with a new date. Important changes will

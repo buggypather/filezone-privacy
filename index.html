@@ -35,8 +35,7 @@
 <body>
 <main>
 <h1>File Zone privacy policy</h1>
-<p><strong>File Zone</strong> is a free Android app that combines a file manager, an optional home screen and a set of built-in tools (document, spreadsheet and slide editors, art, music, 3D and more). It can connect to your cloud storage accounts, such as Google Drive and OneDrive, so you can browse, open, upload and download your files. Google Drive access is limited to files you create or open with File Zone. This page is File Zone's home page and its privacy policy.</p>
-<p class="muted">Effective 3 December 2026 (uninstall section added; rewritten to say what leaves your phone, what starts it, where it goes and what the receiver does with it, including the tracking done by the ads)</p>
+<p class="muted">Effective 6 December 2026 (checked against the app: Google Drive access, subtitle search, and the lists of what File Zone keeps on your phone and which permissions it uses were corrected)</p>
 
 <p>File Zone is a free Android app made by buggypather (“we”). It combines a file manager, an optional
 home screen and a set of built-in tools and editors. This policy explains what information leaves your
@@ -156,7 +155,10 @@ shown and earnings by country. Nothing that identifies you.</p>
     or IONOS, FTP, SFTP):</strong> when you add an account, its sign-in page (Google’s or Microsoft’s for
     Drive and OneDrive) handles your sign-in. Afterwards, the files you open, upload, download or change,
     and the folder lists you browse, go between your phone and that service. In Google Drive, File Zone
-    can see only the files it created or you opened with it.</li>
+    asks only for access to the files and folders it creates itself (it makes a “File Zone” folder at
+    the top of your Drive). It can’t see your other Drive files, and files you add to that folder
+    from Drive’s website or another app don’t show up in File Zone. An account added in an
+    earlier test version may still have wider access until you remove it and add it again.</li>
   <li><strong>Browser history and bookmark sync:</strong> if you turn it on and choose a Google Drive
     account, your browser history and bookmarks are saved to one file in a “filezone” folder in that
     Drive. It syncs when the browser opens (every few minutes at most), when you leave it, and when you
@@ -178,8 +180,10 @@ shown and earnings by country. Nothing that identifies you.</p>
     you play streams from its own server. Song, artist and podcast lookups go to LRCLIB, MusicBrainz,
     Cover Art Archive and Apple. Feeds and podcasts you follow are fetched from their publishers,
     including Reddit, Bluesky, Mastodon, YouTube and Hacker News feeds.</li>
-  <li><strong>Subtitle search (Podnapisi):</strong> the title, year, season, episode and language worked
-    out from the video’s file name. Not the video.</li>
+  <li><strong>Subtitle search (Podnapisi, OpenSubtitles):</strong> the title, year, season, episode and
+    language worked out from the video’s file name. OpenSubtitles, when the app includes its key, also
+    gets a short fingerprint (hash) of the video file, to find subtitles made for that exact file. Not the
+    video itself.</li>
   <li><strong>Currency converter (open.er-api.com, Frankfurter):</strong> which currencies you
     convert.</li>
   <li><strong>Dictionary and thesaurus in Writer (Datamuse, Free Dictionary API):</strong> the word you
@@ -258,6 +262,10 @@ until you turn it on.</p>
   <li><strong>Notification history</strong>, if you turn it on: every notification as it arrives, for 7,
     30 or 90 days, as you choose.</li>
   <li><strong>Subscriptions:</strong> the words of renewal notices you add (at most 20).</li>
+  <li><strong>Clipboard history</strong> (the Super clipboard and the keyboard’s clipboard strip): up to
+    300 things you copied, which can include passwords or private text, until you delete them or turn
+    the history off.</li>
+  <li>Browser history, bookmarks, cookies and downloads; saved places and routes.</li>
   <li>Which apps you use and for how long (for the Open apps screen and recent apps).</li>
   <li>App inspector captures and screenshots, until you delete them.</li>
   <li>Intruder alert photos, until you delete them.</li>
@@ -306,8 +314,10 @@ anywhere.</p>
     Android’s settings. What you type or say there isn’t stored or sent by File Zone, except a question
     you ask the AI assistant.</li>
   <li><strong>Camera, microphone, location, physical activity, Bluetooth and nearby devices,
-    notifications, alarms:</strong> asked by Android the first time a tool needs one, and used only while
-    you use that tool. Location is used only while File Zone is open.</li>
+    notifications, alarms, infrared:</strong> asked by Android the first time a tool needs one (the
+    infrared remote only transmits and reads nothing), and used only while you use that tool. Location
+    is used only while File Zone is open. File Zone doesn’t ask for your contacts, messages, call log,
+    calendar or phone number.</li>
 </ul>
 
 <h2 id="legal">Legal bases (GDPR)</h2>
@@ -367,7 +377,8 @@ it.</p>
 
 <h2>Security</h2>
 <p>File Zone uses encrypted connections (HTTPS) for everything it sends, except plain FTP, HTTP and
-database addresses you enter yourself, and File Zone’s own FTP server on your network. Sign-ins and keys
+database addresses you enter yourself, websites you open that only offer plain HTTP (the browser and
+downloads allow them), and File Zone’s own FTP server on your network. Sign-ins and keys
 are encrypted on the phone.</p>
 
 <h2 id="open">Open source</h2>

@@ -1,6 +1,3 @@
-# File Zone Privacy Policy
+# filezone-privacy
 
-The privacy policy for File Zone, an Android file manager, home screen and set of tools.
-Read it at https://buggypather.github.io/filezone-privacy/
-
-The page is copied from docs/play/privacy-policy.html in the File Zone project.
+The File Zone privacy policy moved to https://bgap.me/filezone/privacy on 11 December 2026 (source: buggypather/fz, filezone/privacy.html). This page now forwards there. google62ff42f144ca5419.html stays for Search Console.

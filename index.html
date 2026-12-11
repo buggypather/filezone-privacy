@@ -35,7 +35,7 @@
 <body>
 <main>
 <h1>File Zone privacy policy</h1>
-<p class="muted">Effective 6 December 2026 (checked against the app: Google Drive access, subtitle search, and the lists of what File Zone keeps on your phone and which permissions it uses were corrected)</p>
+<p class="muted">Effective 10 December 2026 (Google Drive’s “Add from Drive” picker added; test releases may run without ads)</p>
 
 <p>File Zone is a free Android app made by buggypather (“we”). It combines a file manager, an optional
 home screen and a set of built-in tools and editors. This policy explains what information leaves your
@@ -86,7 +86,7 @@ GDPR, California law (CCPA as amended by the CPRA) and other US state privacy la
   (45 days for California requests).</p>
 
 <h2 id="ads">Ads and tracking</h2>
-<p>File Zone is paid for by a small banner ad from Google AdMob. This is the only tracking done for advertising. Two Google libraries also send usage data, described below.</p>
+<p>File Zone is paid for by a small banner ad from Google AdMob. This is the only tracking done for advertising. Two Google libraries also send usage data, described below. Test releases (Google Play’s testing tracks) may run without the banner; when there is no banner, the ads library doesn’t start and nothing in this section is sent.</p>
 <h3>When it runs</h3>
 <ul>
   <li>The first time in a session that you open a screen that shows a banner, File Zone asks Google
@@ -156,9 +156,12 @@ shown and earnings by country. Nothing that identifies you.</p>
     Drive and OneDrive) handles your sign-in. Afterwards, the files you open, upload, download or change,
     and the folder lists you browse, go between your phone and that service. In Google Drive, File Zone
     asks only for access to the files and folders it creates itself (it makes a “File Zone” folder at
-    the top of your Drive). It can’t see your other Drive files, and files you add to that folder
-    from Drive’s website or another app don’t show up in File Zone. An account added in an
-    earlier test version may still have wider access until you remove it and add it again.</li>
+    the top of your Drive), and to files you pick yourself with <em>Add from Drive</em>. That button
+    opens Google’s own file picker (a Google page, under Google’s policy); the files you pick there are
+    shared with File Zone and show in “Picked from Drive”. File Zone can’t see any of your other Drive
+    files, and files you add to its folder from Drive’s website or another app don’t show up in File
+    Zone. An account added in an earlier test version may still have wider access until you remove it
+    and add it again.</li>
   <li><strong>Browser history and bookmark sync:</strong> if you turn it on and choose a Google Drive
     account, your browser history and bookmarks are saved to one file in a “filezone” folder in that
     Drive. It syncs when the browser opens (every few minutes at most), when you leave it, and when you
